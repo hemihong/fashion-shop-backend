@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Dashboard • Fashion Admin</title>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+  <th:block th:replace="~{pages/leftsidebar :: *}"></th:block>
+  <main style="margin-left:240px;padding:24px;font-family:system-ui;">
+    <h2>Dashboard</h2>
+    <div style="display:flex;gap:16px;flex-wrap:wrap;">
+      <div><strong>Total Products:</strong> <span th:text="${totalProducts}">0</span></div>
+      <div><strong>Total Orders:</strong> <span th:text="${totalOrders}">0</span></div>
+      <div><strong>Total Sales:</strong> $<span th:text="${totalSales}">0.00</span></div>
+    </div>
+  </main>
+</body>
+</html>

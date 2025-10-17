@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Login • Fashion Admin</title>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+  <div style="max-width:380px;margin:80px auto;font-family:system-ui;">
+    <h2>Fashion Admin</h2>
+    <form method="post" action="/login">
+      <div><label>Username</label><br/><input type="text" name="username" required/></div>
+      <div style="margin-top:8px;"><label>Password</label><br/><input type="password" name="password" required/></div>
+      <div style="margin-top:12px;"><button type="submit">Login</button></div>
+    </form>
+  </div>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Products • Fashion Admin</title>
+</head>
+<body>
+  <th:block th:replace="~{pages/leftsidebar :: *}"></th:block>
+  <main style="margin-left:240px;padding:24px;font-family:system-ui;">
+    <h2>Products</h2>
+    <a href="/products/create">+ Create Product</a>
+    <table border="1" cellpadding="6" cellspacing="0" style="margin-top:12px;">
+      <thead>
+      <tr><th>ID</th><th>Name</th><th>Price</th><th>Actions</th></tr>
+      </thead>
+      <tbody>
+        <tr th:each="p : ${products}">
+          <td th:text="${p.productId}">1</td>
+          <td th:text="${p.productName}">Sample</td>
+          <td th:text="${p.price}">0.00</td>
+          <td>
+            <a th:href="@{|/products/delete/${p.productId}|}">Delete</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
